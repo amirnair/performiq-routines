@@ -1,0 +1,42 @@
+{
+    "hospital_name": "Demo Hospital",
+    "beds": 50,
+    "revenue": {
+          "monthly_subscription_inr": 14999,
+          "onboarding_fee_inr": 30000
+    },
+    "claude_api": {
+          "usd_inr_rate": 84,
+          "haiku_input_per_mtok_usd": 1.00,
+          "haiku_output_per_mtok_usd": 5.00,
+          "sonnet_input_per_mtok_usd": 3.00,
+          "sonnet_output_per_mtok_usd": 15.00,
+          "cache_hit_rate_pct": 60,
+          "cache_discount_pct": 90,
+          "batch_discount_pct": 50
+    },
+    "token_volumes": {
+          "haiku_daily_input": 25000,
+          "haiku_daily_output": 7000,
+          "sonnet_weekly_input": 15000,
+          "sonnet_weekly_output": 5000,
+          "sonnet_monthly_input": 40000,
+          "sonnet_monthly_output": 15000
+    },
+    "infrastructure": {
+          "pool_cost_inr_month": 3763,
+          "clients_sharing": 10
+    },
+    "whatsapp": {
+          "utility_rate_inr_per_msg": 0.115,
+          "daily_utility_msgs": 5,
+          "marketing_rate_inr_per_msg": 0.86,
+          "monthly_marketing_msgs": 4,
+          "bsp_fee_inr_month_pool": 500
+    },
+    "labour": {
+          "hours_per_month": 4,
+          "rate_inr_per_hour": 2500
+    },
+    "razorpay_fee_pct": 2
+}
